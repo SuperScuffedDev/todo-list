@@ -33,11 +33,35 @@ const projects = [
     {
         name: "this one",
         content: []
-    }
+    },
+    {
+        name: "a",
+        content: [
+            {
+                title: "Do 1",
+                description: " substances",
+                isComplete: false,
+                dueDate: "some time",
+                priority: 0,
+                project: "home"
+            }
+        ]
+    },
+    {
+        name: "home",
+        content: [
+            {
+                title: "Do DrugsDrugsDrugsDrugsDrugs",
+                description: "consume copius copius copius copius copius amounts of illegal substances",
+                isComplete: false,
+                dueDate: "some time",
+                priority: 1,
+                project: "home"
+            }
+        ]
+    },
 ]
 
 const notes = []
 
-new_todo.addEventListener("click", )
-
-loadContent(projects[1].content)
+loadContent(projects[0].content)

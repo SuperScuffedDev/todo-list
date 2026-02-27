@@ -12,7 +12,9 @@ const getPriority = function(value) {
 }
 
 const clearContent = function() {
-    todo_container.replaceChild()
+    while (todo_container.hasChildNodes()) {
+        todo_container.removeChild(todo_container.firstChild)
+    }
 }
 
 const loadContent = function(content) {
