@@ -3,9 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Things to do</title>
 </head>
 <body>
-    
+    <div class="main-container">
+        <header>Your Projects</header>
+        <div class="project-viewer">
+            <nav>
+                <button>Home</button>
+                <button>Notes</button>
+                <button>Projects</button>
+                <div id="project-list">
+                </div>
+                <div id="new-container">
+                    <h2>+</h2>
+                    <div id="new-item">
+                        <button id="new-todo">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+                                <circle
+                                    cx="40"
+                                    cy="40"
+                                    r="20"
+                                    fill="cyan"
+                                    stroke="cyan"
+                                ></circle>
+                                <line
+                                    x1="80"
+                                    x2="180"
+                                    y1="40"
+                                    y2="40"
+                                    stroke="cyan"
+                                    stroke-width="20"
+                                ></line>
+                                <circle
+                                    cx="40"
+                                    cy="100"
+                                    r="20"
+                                    fill="cyan"
+                                    stroke="cyan"
+                                ></circle>
+                                <line
+                                    x1="80"
+                                    x2="180"
+                                    y1="100"
+                                    y2="100"
+                                    stroke="cyan"
+                                    stroke-width="20"
+                                ></line>
+                                <circle
+                                    cx="40"
+                                    cy="160"
+                                    r="20"
+                                    fill="cyan"
+                                    stroke="cyan"
+                                ></circle>
+                                <line
+                                    x1="80"
+                                    x2="180"
+                                    y1="160"
+                                    y2="160"
+                                    stroke="cyan"
+                                    stroke-width="20"
+                                ></line>
+                            </svg>
+                        </button>
+                        <button id="new-project">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+                                <line
+                                    x1="30"
+                                    x2="100"
+                                    y1="170"
+                                    y2="100"
+                                    stroke="cyan"
+                                    stroke-width="40"
+                                ></line>
+                                <polygon
+                                    points="
+                                        60 40
+                                        90 70
+                                        128 31
+                                    "
+                                    fill="cyan"
+                                    stroke="cyan"
+                                    stroke-width="3"
+                                ></polygon>
+                                <line
+                                    x1="110"
+                                    x2="150"
+                                    y1="50"
+                                    y2="90"
+                                    stroke="cyan"
+                                    stroke-width="60"
+                                ></line>
+                                <line
+                                    x1="160"
+                                    x2="170"
+                                    y1="100"
+                                    y2="110"
+                                    stroke="cyan"
+                                    stroke-width="60"
+                                ></line>
+                            </svg>
+                        </button>
+                        <button id="new-note">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+                                <line
+                                    x1="30"
+                                    x2="50"
+                                    y1="170"
+                                    y2="150"
+                                    stroke="cyan"
+                                    stroke-width="40"
+                                ></line>
+                                <line
+                                    x1="60"
+                                    x2="125"
+                                    y1="140"
+                                    y2="75"
+                                    stroke="cyan"
+                                    stroke-width="40"
+                                ></line>
+                                <polygon
+                                    points="
+                                        170 30
+                                        150 75
+                                        125 50
+                                    "
+                                    fill="cyan"
+                                    stroke="cyan"
+                                    stroke-width="1"
+                                ></polygon>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+            </nav>
+            <div id="todo-container">
+            </div>
+        </div>
+    </div>
+    <div>
+        
+    </div>
 </body>
 </html>

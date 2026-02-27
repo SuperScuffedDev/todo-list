@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: cyan;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    width: 100vw;
+    height: 100vh;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    width: 1000px;
+    height: 700px;
+    border-radius: 10px;
+}
+
+header {
+    width: 100%;
+    height: 5%;
+    text-align: center;
+    border: 5px cyan solid;
+    border-radius: 10px 10px 0 0;
+}
+
+.project-viewer {
+    display: flex;
+    width: 100%;
+    height: 95%;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    height: 100%;
+    border: 5px cyan solid;
+    padding: 10px;
+    border-radius: 0 0 0 10px;
+}
+
+button {
+    background-color: black;
+    border-style: none;
+
+    font-size: 32px;
+}
+
+#todo-container {
+    width: 80%;
+    height: 100%;
+    border: 5px cyan solid;
+    border-radius: 0 0 10px 0;
+    padding: 10px;
+}
+
+.todo {
+    display: flex;
+    flex-direction: column;
+    border: 5px cyan solid;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.todo > div {
+    display: flex;
+    justify-content: space-between;
+}
+
+.todo > div > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.todo > div > div > div  {
+    display: flex;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 10px;   
+}
+
+.description {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.priority {
+    border-top: 5px cyan solid;
+    border-right: 5px cyan solid;
+    border-radius: 0 10px 0 0;
+    margin: 10px 0 -10px -10px;
+    padding: 8px;
+    text-align: center;
+}
+
+.due-date {
+    margin: 10px 0 -15px 0;
+    padding: 13px;
+    text-align: center;
+}
+
+input[type="checkbox"] {
+    appearance: none;
+}
+
+.checkbox {
+    width: 40px;
+    height: 40px;
+    border: 5px cyan solid;
+    margin-right: 16px;
+}
+
+svg {
+    width: 100%;
+    border: 5px cyan solid;
+    border-radius: 10px;
+}
+
+#new-item {
+    display: flex;
+    justify-content: space-between;
+}
+
+#new-item > button {
+    width: 30%;
+}
+
+#new-container {
+    margin-top: auto;
+}
